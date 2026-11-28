@@ -1,0 +1,11 @@
+<!--
+This isn't wired into a build — there's no .xcodeproj in this repo yet.
+Once you create the Xcode project (see the setup steps Claude gave you),
+add this key either:
+  a) In Xcode: select the app target -> Info tab -> "+" ->
+     "Privacy - Location When In Use Usage Description" -> paste the string below, or
+  b) By pasting this <key>/<string> pair directly into the target's Info.plist source.
+Skipping this makes the app crash the instant it asks for location permission.
+-->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Kulam uses your location to show nearby games and sort them by distance.</string>
